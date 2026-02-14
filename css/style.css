@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: white;
+  text-shadow:2px 2px 2px black;
+}
+
+body::before {
+  content:"";
+  position: fixed;
+  inset: 0;
+  background-image: url('../img/zorin-os-light-4k-gp.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(255,255,255,0.2);
+  filter: blur(12px);
+  transform: scale(1.05);
+  z-index: -1;
+}
